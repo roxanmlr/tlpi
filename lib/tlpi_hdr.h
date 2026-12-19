@@ -23,7 +23,8 @@
 #undef FALSE
 #endif
 
-typedef enum { FALSE, TRUE } Boolean;
+typedef enum
+{ FALSE, TRUE } Boolean;
 
 #define min(m, n) ((m) < (n) ? (m) : (n))
 #define max(m, n) ((m) > (n) ? (m) : (n))
